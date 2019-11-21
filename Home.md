@@ -69,5 +69,4 @@ Questo è stato possibile attraverso l'utilizzo di una _LinkedList_ dove vengono
 Con l'utilizzo di un if/else controllo che la LinkedList contenga sempre 10 messaggi; in caso contrario aggiungo gli ultimi messaggi (questo quando si è all'inizio di un chat). Quando invece il client ha inviato un nuovo messaggio e la LinkedList contiene già 10 messaggi, devo rimuovere il primo inserito e inserire l'ultimo inviato.
 
 3. L'ultima modifica che ho fatto è stata quella di inserire l'interfaccia grafica del Client. Inserendo un JFrame nel progetto client ho creato una semplice interfaccia grafica che permette di inserire il nostro username e il testo che io voglio inviare. Quando viene premuto il tasto INVIO attraverso una funzione stampa il messaggio in un'area chat creata apposta così: 
-
-`**nome: testoMessaggio**`
+`nome: testoMessaggio`
