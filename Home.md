@@ -67,3 +67,5 @@ CODICE:
 2. La seconda modifica riportata è stata la possibilità di un nuovo client, che si collega al server, di **visualizzare gli ultimi 10 messaggi** .
 Questo è stato possibile attraverso l'utilizzo di una _LinkedList_ dove vengono salvati e perennemente aggiornati gli ultimi 10 messaggi e al collegamento di un nuovo client vengono stampati in output attraverso un for.
 Con l'utilizzo di un if/else controllo che la LinkedList contenga sempre 10 messaggi; in caso contrario aggiungo gli ultimi messaggi (questo quando si è all'inizio di un chat). Quando invece il client ha inviato un nuovo messaggio e la LinkedList contiene già 10 messaggi, devo rimuovere il primo inserito e inserire l'ultimo inviato.
+
+3. L'ultima modifica che ho fatto è stata quella di inserire l'interfaccia grafica del Client. Inserendo un JFrame nel progetto client ho creato una semplice interfaccia grafica che permette di inserire il nostro username e il testo che io voglio inviare. L'unica funzione che ho inserito è stato al momento 
